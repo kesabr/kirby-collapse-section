@@ -1,0 +1,21 @@
+{
+    "name": "kesabr/kirby-collapse-section",
+    "description": "A Kirby plugin that adds a collapse section to the panel",
+    "type": "kirby-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kenan Brunner",
+            "email": "hello@kenanbrunner.ch"
+        }
+    ],
+    "version": "1.0.0",
+    "require": {
+        "getkirby/composer-installer": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "SvenSpreng\\CollapseSection\\": "src/"
+        }
+    }
+}

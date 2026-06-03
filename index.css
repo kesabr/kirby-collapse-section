@@ -1,0 +1,38 @@
+.k-collapse-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-6);
+    width: 100%;
+    height: var(--height-xs);
+    padding: 0;
+    margin-bottom: var(--spacing-5);
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--color-border);
+    cursor: pointer;
+    font-size: inherit;
+    font-weight: var(--font-semi);
+    color: var(--color-text);
+    text-align: left;
+}
+
+.k-collapse-toggle:focus-visible {
+    outline: var(--outline);
+    outline-offset: 2px;
+    border-radius: var(--rounded);
+}
+
+.k-collapse-icon {
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    color: var(--color-text-dimmed);
+    transition: transform 0.15s ease;
+    transform: rotate(0deg);
+}
+
+.k-collapse-icon[data-open="true"] {
+    transform: rotate(90deg);
+}
